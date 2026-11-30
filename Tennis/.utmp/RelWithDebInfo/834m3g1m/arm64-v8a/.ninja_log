@@ -1,10 +1,10 @@
 # ninja log v5
-30	1604	8172385504013859	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	94ff5e28df59857a
-51	1617	8172385504117240	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	53937d805c21a925
-0	1659	8172385504566985	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	370ed05295444859
-75	1669	8172385504672722	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	7416f687e7667f5
-20	1707	8172385505040939	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	37b53265c40a364f
-64	1927	8172385507277155	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d630f5e4872f0b76
-40	1937	8172385507316727	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	a4ecf2455def0725
-11	2014	8172385508112119	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	77c6191d6f2c29ab
-2014	2221	8172385510218356	C:/Users/k00319579/Downloads/TennisBallInteraction/Tennis/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/834m3g1m/obj/arm64-v8a/libgame.so	6458739fdc55cbc
+85	2668	8177545123518284	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	94ff5e28df59857a
+35	2699	8177545123758201	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	53937d805c21a925
+1	2752	8177545124391442	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	370ed05295444859
+100	2765	8177545124544023	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	7416f687e7667f5
+12	2863	8177545125536426	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	37b53265c40a364f
+117	3110	8177545128049930	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d630f5e4872f0b76
+68	3190	8177545128830678	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	a4ecf2455def0725
+22	3342	8177545130303678	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	77c6191d6f2c29ab
+3343	3560	8177545132519790	C:/Users/k00319579/Downloads/TennisBallInteraction/Tennis/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/834m3g1m/obj/arm64-v8a/libgame.so	6458739fdc55cbc

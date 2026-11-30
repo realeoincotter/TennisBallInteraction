@@ -8,8 +8,8 @@ PhysicsMaterial:
   m_PrefabAsset: {fileID: 0}
   m_Name: Bounce
   serializedVersion: 2
-  m_DynamicFriction: 0.61
-  m_StaticFriction: 0.43
-  m_Bounciness: 0.78
+  m_DynamicFriction: 0.36
+  m_StaticFriction: 0.21
+  m_Bounciness: 0.85
   m_FrictionCombine: 0
   m_BounceCombine: 3

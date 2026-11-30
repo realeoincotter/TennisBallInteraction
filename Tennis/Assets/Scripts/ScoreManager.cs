@@ -8,7 +8,8 @@ public class ScoreManager : MonoBehaviour
 
     public TMP_Text scoreText;     // shows "Score: 1250"
     public TMP_Text highScoreText; // shows "Best: 3000" (optional)
-    public TMP_Text hitText;       // pops up "+500!" (optional)
+    public TMP_Text hitText;       // shows "Bullseye + 500"
+
 
     public int Score { get; private set; }
     public int HighScore { get; private set; }
